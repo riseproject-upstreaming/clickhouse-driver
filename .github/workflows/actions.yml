@@ -247,6 +247,7 @@ jobs:
 
   wheels-macos:
     name: Wheels for OS X
+    if: false
     needs: valgrind
     runs-on: macos-latest
     steps:
@@ -346,6 +347,7 @@ jobs:
           - aarch64
           - ppc64le
           - s390x
+          - riscv64
     steps:
       - uses: actions/checkout@v4
 #      - name: Login to Docker Hub
