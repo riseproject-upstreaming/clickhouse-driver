@@ -247,6 +247,7 @@ jobs:
 
   wheels-macos:
     name: Wheels for OS X
+    if: false
     needs: valgrind
     runs-on: macos-latest
     steps:
